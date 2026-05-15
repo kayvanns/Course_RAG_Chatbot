@@ -1,0 +1,15 @@
+torch>=2.0.0
+bitsandbytes>=0.39.0
+transformers>=4.40.0
+accelerate>=0.27.0
+datasets>=2.18.0
+peft>=0.10.0
+trl>=0.8.0
+huggingface_hub>=0.22.0
+sentencepiece
+nltk>=3.8.0
+sentence-transformers>=2.7.0
+streamlit>=1.32.0
+haystack-ai>=2.3.0
+elasticsearch-haystack>=2.2.0
+chromadb>=0.4.0
