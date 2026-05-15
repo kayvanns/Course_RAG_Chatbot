@@ -84,42 +84,6 @@ Streamlit UI                — chat interface with expandable retrieved-docs si
 
 ---
 
-## Setup
-
-### Prerequisites
-
-- Python 3.10+
-- CUDA GPU with ≥15 GB VRAM for fine-tuning (T4 on free Google Colab works)
-- [Elastic Cloud](https://cloud.elastic.co) free-trial account
-- HuggingFace account with access granted to [`meta-llama/Llama-3.2-1B-Instruct`](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct)
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the Streamlit chatbot
-
-```bash
-export ES_CLOUD_ID="<your-elastic-cloud-id>"
-export ES_API_KEY="<your-elastic-api-key>"
-streamlit run app.py
-```
-
-### Run the full pipeline (fine-tuning + RAG)
-
-Open `notebook.ipynb` in Google Colab with a **T4 GPU** runtime and run sections top-to-bottom:
-
-1. **Section 0** — install dependencies, download transcripts, HuggingFace login
-2. **Section 1** — baseline inference with Llama-3.2-1B-Instruct
-3. **Section 2** — transcript preprocessing → Qwen QA generation → LoRA fine-tuning → perplexity evaluation
-4. **Section 3** — Elasticsearch indexing → chunking comparison → RAG pipeline → Streamlit
-
-> Re-run the install cell after every Colab runtime restart. `%reset -f` (before Section 3) clears Python variables only — packages stay installed.
-
----
-
 ## Project Structure
 
 ```
